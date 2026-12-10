@@ -2845,7 +2845,7 @@
    "version": "1.21.0",
    "label": "Text",
    "config": {
-    "text": "<p style=\"margin:0;\"><a href=\"https://yuhanwu-ncsu.github.io/apnep-conflicts-viewer-react-preview/\" target=\"_blank\" rel=\"noopener\">Updated version ↗</a></p>",
+    "text": "<p style=\"margin:0;\"><a href=\"https://yuhanwu-ncsu.github.io/apnep-conflicts-viewer/\" target=\"_blank\" rel=\"noopener\">Updated version ↗</a></p>",
     "placeholder": "Double click to edit text",
     "style": {
      "wrap": true
